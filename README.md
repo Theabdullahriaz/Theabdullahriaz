@@ -12,6 +12,8 @@
 <a href="https://theabdullahriaz.github.io/ad-profit-calculator/"><img height="48" src="images/btn-calculator.png" alt="Free ad profit calculator" /></a>
 </p>
 
+<h1>Abdullah Riaz, Performance Marketer</h1>
+
 Karachi, Pakistan &nbsp;·&nbsp; Open to clients worldwide<br />
 BBA, Iqra University &nbsp;·&nbsp; BCom, University of Karachi
 
@@ -21,11 +23,11 @@ BBA, Iqra University &nbsp;·&nbsp; BCom, University of Karachi
 
 ## About
 
-I run paid ads for online stores, and I judge every campaign by paid orders, not clicks.
+I'm Abdullah Riaz, a performance marketer based in Karachi, Pakistan. I run Meta, Google, TikTok and Snapchat Ads for ecommerce brands, and I judge every campaign by paid orders, not clicks.
 
 I didn't start in marketing. I started in ecommerce operations, assigning couriers and fixing late orders. I saw how bad traffic turns into cancelled orders and lost money. That is why I look at the whole store, not only the ad account.
 
-- **Performance marketing:** Meta, Google, TikTok and Snapchat Ads, with $1M+ in ad spend managed every year
+- **Performance marketing:** campaign setup, testing and scaling, with $1M+ in ad spend managed every year
 - **Growth strategy:** offers, order value, profit per order and where the next dollar should go
 - **Ecommerce consulting:** ad account, store and tracking audits in plain English
 - **Teaching:** 300+ students since 2019, so I can explain every decision simply
